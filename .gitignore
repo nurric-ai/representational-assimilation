@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Model checkpoints & large binaries
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+
+# Logs & experiment outputs
+*.log
+wandb/
+runs/
+RA27_100M_run/
+.DS_Store
